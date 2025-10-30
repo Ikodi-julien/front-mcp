@@ -1,0 +1,19 @@
+{
+    "mcpServers": {
+        "default-server": {
+            "command": "node",
+            "args": ["./src/index.js"],
+            "type": "streamable-http",
+            "url": "http://localhost:3210/mcp",
+            "note": "For Streamable HTTP connections, add this URL directly in your MCP Client",
+            "env": {
+                "HOME": "/home/julien",
+                "LOGNAME": "julien",
+                "PATH": "/var/www/html/mcp/node_modules/.bin:/var/www/html/node_modules/.bin:/var/www/node_modules/.bin:/var/node_modules/.bin:/node_modules/.bin:/home/julien/.nvm/versions/node/v22.19.0/lib/node_modules/npm/node_modules/@npmcli/run-script/lib/node-gyp-bin:/var/www/html/mcp/node_modules/.bin:/var/www/html/node_modules/.bin:/var/www/node_modules/.bin:/var/node_modules/.bin:/node_modules/.bin:/home/julien/.nvm/versions/node/v22.19.0/lib/node_modules/npm/node_modules/@npmcli/run-script/lib/node-gyp-bin:/home/julien/.nvm/versions/node/v22.19.0/bin:/home/julien/.vscode-server/cli/servers/Stable-0f0d87fa9e96c856c5212fc86db137ac0d783365/server/bin/remote-cli:/home/julien/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/home/julien/Android/Sdk/emulator:/home/julien/Android/Sdk/platform-tools:/home/julien/.vscode-server/data/User/globalStorage/github.copilot-chat/debugCommand:/home/julien/Android/Sdk/emulator:/home/julien/Android/Sdk/platform-tools",
+                "SHELL": "/bin/bash",
+                "TERM": "xterm-256color",
+                "USER": "julien"
+            }
+        }
+    }
+}

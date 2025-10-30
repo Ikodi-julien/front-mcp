@@ -1,0 +1,26 @@
+{
+    "type": "module",
+    "scripts": {
+        "start": "node index.js",
+        "dev": "vite",
+        "build": "vite build",
+        "build:watch": "vite build --watch",
+        "preview": "vite preview"
+    },
+    "name": "app-chat-mcp",
+    "version": "1.0.0",
+    "description": "Example project for using the Model Context Protocol SDK",
+    "main": "index.js",
+    "dependencies": {
+        "dotenv": "^17.2.2",
+        "express": "^5.1.0",
+        "react": "^19.1.1",
+        "react-dom": "^19.1.1"
+    },
+    "devDependencies": {
+        "@types/react": "^19.1.14",
+        "@types/react-dom": "^19.1.9",
+        "@vitejs/plugin-react": "^5.0.4",
+        "vite": "^7.1.7"
+    }
+}
